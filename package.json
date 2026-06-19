@@ -1,0 +1,9 @@
+{
+  "name": "expectation-management-coach",
+  "version": "1.0.0",
+  "description": "Free AI coach built on Gilbert Chihwayi's EMPOWER Framework and EXPECT Model, promoting The Power of Expectation Management.",
+  "private": true,
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
